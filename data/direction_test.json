@@ -13,7 +13,7 @@
   ],
   "held_back": [
    "2025-07-01",
-   "2026-11-28"
+   "2026-11-29"
   ]
  },
  "horizon_days": 30,
@@ -29,9 +29,9 @@
    "periods": 13
   },
   "held_back": {
-   "days": 486,
-   "avg_move_pct": -2.64,
-   "pct_up": 45.9,
+   "days": 487,
+   "avg_move_pct": -2.69,
+   "pct_up": 45.8,
    "periods": 17
   }
  },
@@ -94,9 +94,9 @@
       "periods": 5
      },
      "neutral": {
-      "days": 132,
-      "avg_move_pct": -13.81,
-      "pct_up": 18.9,
+      "days": 133,
+      "avg_move_pct": -13.9,
+      "pct_up": 18.8,
       "periods": 10
      },
      "bearish": {
@@ -127,7 +127,7 @@
       ]
      },
      "held_back": {
-      "spread_points": 1.31,
+      "spread_points": 1.47,
       "enough_periods": true,
       "pass": false,
       "compared": [
@@ -173,9 +173,9 @@
       "periods": 12
      },
      "bearish": {
-      "days": 137,
-      "avg_move_pct": -3.76,
-      "pct_up": 46.7,
+      "days": 138,
+      "avg_move_pct": -3.92,
+      "pct_up": 46.4,
       "periods": 9
      },
      "unknown_days": 0
@@ -240,9 +240,9 @@
       "periods": 7
      },
      "neutral": {
-      "days": 181,
-      "avg_move_pct": -0.7,
-      "pct_up": 46.4,
+      "days": 182,
+      "avg_move_pct": -0.84,
+      "pct_up": 46.2,
       "periods": 10
      },
      "bearish": {
@@ -273,7 +273,7 @@
       ]
      },
      "held_back": {
-      "spread_points": 19.22,
+      "spread_points": 19.27,
       "enough_periods": false,
       "pass": false,
       "compared": [
@@ -307,9 +307,9 @@
       "periods": 2
      },
      "other": {
-      "days": 480,
-      "avg_move_pct": -2.88,
-      "pct_up": 45.4,
+      "days": 481,
+      "avg_move_pct": -2.93,
+      "pct_up": 45.3,
       "periods": 17
      },
      "unknown_days": 0
