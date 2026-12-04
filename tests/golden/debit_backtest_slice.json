@@ -5,15 +5,21 @@
  ],
  "scorecard": {
   "held_back": {
-   "avg_days": 40.5,
-   "avg_per_1000": 501.8,
-   "best_per_1000": 1000.0,
+   "avg_days": 45.5,
+   "avg_per_1000": 8.8,
+   "best_per_1000": 16.6,
    "by_condition": {
     "CHEAP, SOL down": {
-     "avg_per_1000": 501.8,
-     "total_per_1000": 1003.5,
-     "trades": 2,
-     "wins": 2
+     "avg_per_1000": 0.9,
+     "total_per_1000": 0.9,
+     "trades": 1,
+     "wins": 1
+    },
+    "CHEAP, SOL up": {
+     "avg_per_1000": 16.6,
+     "total_per_1000": 16.6,
+     "trades": 1,
+     "wins": 1
     }
    },
    "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -23,7 +29,7 @@
     "per_1000": -265.5
    },
    "exits": {
-    "take profit": 1,
+    "take profit / time exit": 1,
     "time exit / take profit": 1
    },
    "hold_sol": {
@@ -36,27 +42,27 @@
    "max_drawdown_per_1000": 0.0,
    "max_losing_streak": 0,
    "stored_chain_entries": 0,
-   "total_per_1000": 1003.5,
+   "total_per_1000": 17.5,
    "trades": 2,
    "win_rate": 1.0,
-   "worst_per_1000": 3.5
+   "worst_per_1000": 0.9
   },
   "in_sample": {
-   "avg_days": 50.2,
-   "avg_per_1000": 105.3,
-   "best_per_1000": 329.9,
+   "avg_days": 40.3,
+   "avg_per_1000": 443.9,
+   "best_per_1000": 1000.0,
    "by_condition": {
     "CHEAP, SOL down": {
-     "avg_per_1000": 198.8,
-     "total_per_1000": 397.6,
+     "avg_per_1000": 665.0,
+     "total_per_1000": 1329.9,
      "trades": 2,
      "wins": 2
     },
     "CHEAP, SOL up": {
-     "avg_per_1000": 11.8,
-     "total_per_1000": 23.6,
-     "trades": 2,
-     "wins": 2
+     "avg_per_1000": 1.7,
+     "total_per_1000": 1.7,
+     "trades": 1,
+     "wins": 1
     }
    },
    "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -66,8 +72,8 @@
     "per_1000": -66.5
    },
    "exits": {
-    "take profit / time exit": 3,
-    "time exit / take profit": 1
+    "take profit": 1,
+    "take profit / time exit": 2
    },
    "hold_sol": {
     "from": "2024-06-01",
@@ -79,124 +85,124 @@
    "max_drawdown_per_1000": 0.0,
    "max_losing_streak": 0,
    "stored_chain_entries": 0,
-   "total_per_1000": 421.2,
-   "trades": 4,
+   "total_per_1000": 1331.6,
+   "trades": 3,
    "win_rate": 1.0,
-   "worst_per_1000": 4.0
+   "worst_per_1000": 1.7
   }
  },
  "strategy_version": 2,
  "summary": {
-  "avg_days": 47,
-  "avg_per_1000": 237.4,
+  "avg_days": 42.4,
+  "avg_per_1000": 269.8,
   "best_per_1000": 1000.0,
   "exits": {
    "take profit": 1,
    "take profit / time exit": 3,
-   "time exit / take profit": 2
+   "time exit / take profit": 1
   },
   "max_drawdown_per_1000": 0.0,
   "stored_chain_entries": 0,
-  "total_per_1000": 1424.7,
-  "trades": 6,
+  "total_per_1000": 1349.1,
+  "trades": 5,
   "win_rate": 1.0,
-  "worst_per_1000": 3.5
+  "worst_per_1000": 0.9
  },
  "trades": [
   {
-   "Kl": 190.0,
-   "Ks": 237.5,
-   "S": 173.81,
-   "S_exit": 158.74,
+   "Kl": 172.5,
+   "Ks": 215.0,
+   "S": 153.47,
+   "S_exit": 122.99,
    "chain": "model",
    "credit": null,
-   "date": "2024-06-04",
-   "days": 43,
+   "date": "2024-07-14",
+   "days": 21,
    "direction": "neutral",
    "entry_conditions": {
-    "below_30d_high_pct": 4.1,
+    "below_30d_high_pct": 0.0,
     "iv_percentile": null,
-    "sol_30d_change_pct": 17.0,
+    "sol_30d_change_pct": 6.8,
     "verdict": "CHEAP"
    },
-   "exit": "time exit / take profit",
-   "exit_date": "2024-07-17",
-   "expiry": "2024-07-26",
+   "exit": "take profit",
+   "exit_date": "2024-08-04",
+   "expiry": "2024-08-30",
    "max_loss": 1000.0,
-   "pnl_per_1000": 67.7,
+   "pnl_per_1000": 1000.0,
    "sides": [
     {
-     "Kl": 190.0,
-     "Ks": 237.5,
-     "cost": 7.1981,
-     "exit": "time exit",
-     "exit_date": "2024-07-17",
+     "Kl": 172.5,
+     "Ks": 215.0,
+     "cost": 5.9807,
+     "exit": "take profit",
+     "exit_date": "2024-07-21",
      "kind": "call",
-     "pnl_per_1000": -432.3,
+     "pnl_per_1000": 500.0,
      "share": 0.5,
-     "value": 0.9743
+     "value": 11.9614
     },
     {
-     "Kl": 167.5,
-     "Ks": 125.0,
-     "cost": 11.2912,
+     "Kl": 147.5,
+     "Ks": 110.0,
+     "cost": 10.8156,
      "exit": "take profit",
-     "exit_date": "2024-06-14",
+     "exit_date": "2024-08-04",
      "kind": "put",
      "pnl_per_1000": 500.0,
      "share": 0.5,
-     "value": 22.5824
+     "value": 21.6312
     }
    ],
-   "strikes_text": "call 190/237.5 + put 167.5/125",
+   "strikes_text": "call 172.5/215 + put 147.5/110",
    "verdict": "CHEAP"
   },
   {
-   "Kl": 177.5,
-   "Ks": 222.5,
-   "S": 156.8,
+   "Kl": 160.0,
+   "Ks": 200.0,
+   "S": 142.97,
    "S_exit": 241.79,
    "chain": "model",
    "credit": null,
-   "date": "2024-09-30",
-   "days": 51,
+   "date": "2024-10-05",
+   "days": 46,
    "direction": "neutral",
    "entry_conditions": {
-    "below_30d_high_pct": 0.6,
-    "iv_percentile": 11.4,
-    "sol_30d_change_pct": 18.1,
+    "below_30d_high_pct": 9.3,
+    "iv_percentile": 16.4,
+    "sol_30d_change_pct": 11.7,
     "verdict": "CHEAP"
    },
    "exit": "take profit / time exit",
    "exit_date": "2024-11-20",
    "expiry": "2024-11-29",
    "max_loss": 1000.0,
-   "pnl_per_1000": 4.0,
+   "pnl_per_1000": 1.7,
    "sides": [
     {
-     "Kl": 177.5,
-     "Ks": 222.5,
-     "cost": 6.07,
+     "Kl": 160.0,
+     "Ks": 200.0,
+     "cost": 5.6801,
      "exit": "take profit",
-     "exit_date": "2024-11-05",
+     "exit_date": "2024-10-20",
      "kind": "call",
      "pnl_per_1000": 500.0,
      "share": 0.5,
-     "value": 12.14
+     "value": 11.3602
     },
     {
-     "Kl": 152.5,
-     "Ks": 115.0,
-     "cost": 11.6538,
+     "Kl": 139.0,
+     "Ks": 104.0,
+     "cost": 10.535,
      "exit": "time exit",
      "exit_date": "2024-11-20",
      "kind": "put",
-     "pnl_per_1000": -496.0,
+     "pnl_per_1000": -498.3,
      "share": 0.5,
-     "value": 0.0939
+     "value": 0.0355
     }
    ],
-   "strikes_text": "call 177.5/222.5 + put 152.5/115",
+   "strikes_text": "call 160/200 + put 139/104",
    "verdict": "CHEAP"
   },
   {
@@ -248,147 +254,99 @@
    "verdict": "CHEAP"
   },
   {
-   "Kl": 165.0,
-   "Ks": 205.0,
-   "S": 150.51,
+   "Kl": 163.0,
+   "Ks": 204.0,
+   "S": 147.9,
    "S_exit": 186.98,
    "chain": "model",
    "credit": null,
-   "date": "2025-06-28",
-   "days": 53,
+   "date": "2025-07-04",
+   "days": 47,
    "direction": "neutral",
    "entry_conditions": {
-    "below_30d_high_pct": 9.9,
-    "iv_percentile": 0.3,
-    "sol_30d_change_pct": -7.5,
+    "below_30d_high_pct": 11.4,
+    "iv_percentile": 0.5,
+    "sol_30d_change_pct": -3.0,
     "verdict": "CHEAP"
    },
    "exit": "take profit / time exit",
    "exit_date": "2025-08-20",
    "expiry": "2025-08-29",
    "max_loss": 1000.0,
-   "pnl_per_1000": 19.6,
+   "pnl_per_1000": 16.6,
    "sides": [
     {
-     "Kl": 165.0,
-     "Ks": 205.0,
-     "cost": 6.2175,
+     "Kl": 163.0,
+     "Ks": 204.0,
+     "cost": 5.9344,
      "exit": "take profit",
      "exit_date": "2025-07-16",
      "kind": "call",
      "pnl_per_1000": 500.0,
      "share": 0.5,
-     "value": 12.435
+     "value": 11.8689
     },
     {
-     "Kl": 145.0,
-     "Ks": 107.5,
-     "cost": 10.143,
+     "Kl": 143.0,
+     "Ks": 107.0,
+     "cost": 9.8853,
      "exit": "time exit",
      "exit_date": "2025-08-20",
      "kind": "put",
-     "pnl_per_1000": -480.4,
+     "pnl_per_1000": -483.4,
      "share": 0.5,
-     "value": 0.3984
+     "value": 0.3279
     }
    ],
-   "strikes_text": "call 165/205 + put 145/107.5",
+   "strikes_text": "call 163/204 + put 143/107",
    "verdict": "CHEAP"
   },
   {
-   "Kl": 227.5,
-   "Ks": 285.0,
-   "S": 202.22,
-   "S_exit": 156.91,
+   "Kl": 257.5,
+   "Ks": 322.5,
+   "S": 231.19,
+   "S_exit": 143.66,
    "chain": "model",
    "credit": null,
-   "date": "2025-09-27",
-   "days": 37,
-   "direction": "neutral",
-   "entry_conditions": {
-    "below_30d_high_pct": 17.9,
-    "iv_percentile": 9.8,
-    "sol_30d_change_pct": -3.2,
-    "verdict": "CHEAP"
-   },
-   "exit": "take profit",
-   "exit_date": "2025-11-03",
-   "expiry": "2025-11-28",
-   "max_loss": 1000.0,
-   "pnl_per_1000": 1000.0,
-   "sides": [
-    {
-     "Kl": 227.5,
-     "Ks": 285.0,
-     "cost": 8.0406,
-     "exit": "take profit",
-     "exit_date": "2025-10-04",
-     "kind": "call",
-     "pnl_per_1000": 500.0,
-     "share": 0.5,
-     "value": 16.0813
-    },
-    {
-     "Kl": 195.0,
-     "Ks": 145.0,
-     "cost": 14.7642,
-     "exit": "take profit",
-     "exit_date": "2025-11-03",
-     "kind": "put",
-     "pnl_per_1000": 500.0,
-     "share": 0.5,
-     "value": 29.5285
-    }
-   ],
-   "strikes_text": "call 227.5/285 + put 195/145",
-   "verdict": "CHEAP"
-  },
-  {
-   "Kl": 175.0,
-   "Ks": 217.5,
-   "S": 156.91,
-   "S_exit": 122.73,
-   "chain": "model",
-   "credit": null,
-   "date": "2025-11-03",
+   "date": "2025-10-06",
    "days": 44,
    "direction": "neutral",
    "entry_conditions": {
-    "below_30d_high_pct": 32.2,
-    "iv_percentile": 11.7,
-    "sol_30d_change_pct": -33.7,
+    "below_30d_high_pct": 6.2,
+    "iv_percentile": 15.6,
+    "sol_30d_change_pct": 13.9,
     "verdict": "CHEAP"
    },
    "exit": "time exit / take profit",
-   "exit_date": "2025-12-17",
-   "expiry": "2025-12-26",
+   "exit_date": "2025-11-19",
+   "expiry": "2025-11-28",
    "max_loss": 1000.0,
-   "pnl_per_1000": 3.5,
+   "pnl_per_1000": 0.9,
    "sides": [
     {
-     "Kl": 175.0,
-     "Ks": 217.5,
-     "cost": 6.1808,
+     "Kl": 257.5,
+     "Ks": 322.5,
+     "cost": 9.3652,
      "exit": "time exit",
-     "exit_date": "2025-12-17",
+     "exit_date": "2025-11-19",
      "kind": "call",
-     "pnl_per_1000": -496.5,
+     "pnl_per_1000": -499.1,
      "share": 0.5,
-     "value": 0.0429
+     "value": 0.0168
     },
     {
-     "Kl": 152.5,
-     "Ks": 115.0,
-     "cost": 11.2754,
+     "Kl": 225.0,
+     "Ks": 167.5,
+     "cost": 17.1395,
      "exit": "take profit",
-     "exit_date": "2025-12-15",
+     "exit_date": "2025-10-10",
      "kind": "put",
      "pnl_per_1000": 500.0,
      "share": 0.5,
-     "value": 22.5509
+     "value": 34.279
     }
    ],
-   "strikes_text": "call 175/217.5 + put 152.5/115",
+   "strikes_text": "call 257.5/322.5 + put 225/167.5",
    "verdict": "CHEAP"
   }
  ],

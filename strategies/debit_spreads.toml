@@ -76,6 +76,8 @@ direction = "data_only"             # see [direction]
 weekly_ahead_days = 15
 month_ends_ahead = 2
 quarter_ends_ahead = 2
+listing_lag_days = 7                # 2026-12-04 correction: the furthest month-end/quarter-end appears only 7 days
+                                    # after the previous one expires (Jan 2027 month-end: first seen 2026-12-04)
 
 [evaluation]
 in_sample = ["2024-06-01", "2025-06-30"]   # same windows as strategies/bull_put_spread.toml

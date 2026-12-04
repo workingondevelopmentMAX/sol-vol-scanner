@@ -2,6 +2,20 @@
 
 Newest first. Each entry: what was decided, and why. Numbers are from the analysis at the time.
 
+### 2026-12-04 · Expiry calendar: the next month-end appears a week after the last one expires
+After the 2026-11-27 month-end expired, the stored chains of 11-28 to 12-03 listed only one month-end (Dec 25) plus
+the quarter-ends (Dec 25, Mar 26). The January month-end (2027-01-29) first appeared on 2026-12-04, together with the new
+Dec 18 weekly: seven days after the previous month-end expired. `[backtest.calendar] listing_lag_days = 7` in
+`strategies/debit_spreads.toml` now models this: the furthest month-end (and, by assumption, the furthest quarter-end)
+is listed only 7 days after the previous one expired. The model then matches every stored chain (2026-11-19 to
+12-04) for month- and quarter-ends. One observation only; to be rechecked at the next month-end (2026-12-25).
+Effect, debit spreads "as written": practice 4 trades +$421 -> 3 trades +$1,332; unseen 8 trades +$1,225 -> 8 trades
+**-$689** (weekly buying with the same money -$2,866). **Not passed** (total must be above 0). Two +$1,000 unseen wins
+(entries 2025-09-27 and 2025-12-27) disappear: on those days the 60-day expiry was not yet listed, so the trade entered
+on different days. The result swings this much on entry timing, which says the evidence is thin either way. The
+2026-11-27 "passed at the minimum" reading is withdrawn. Debit backtest golden file updated deliberately
+(6 trades +$1,424.7 -> 5 trades +$1,349.1). Put spread unchanged (no `[backtest.calendar]`).
+
 ### 2026-11-27 · Expiry calendar: a month-end on the day itself still counts
 On 2026-11-27 (the last Friday of November) the stored chain, fetched at 02:24 UTC, still listed that day's 08:00
 expiry and did not yet list the January month-end; the model had added January a day early. The calendar rule in

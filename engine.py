@@ -158,15 +158,30 @@ def listed_expiries(day: date, cal: dict) -> list[date]:
     `weekly_ahead_days` away, the last Friday of the current and next `month_ends_ahead - 1` months, and the last
     Friday of the next `quarter_ends_ahead` quarter months (Mar, Jun, Sep, Dec). Only dates after `day`.
     A month- or quarter-end falling ON `day` still counts towards the limit: the daily check runs before that
-    expiry's 08:00 UTC close, and Deribit lists the next series only after it (seen on 2026-11-27)."""
+    expiry's 08:00 UTC close, and Deribit lists the next series only after it (seen on 2026-11-27).
+    `listing_lag_days`: the furthest month-end (and furthest quarter-end) is added only this many days after the
+    previous one expired (2026-11-27 expiry -> 2027-01-29 first listed on 2026-12-04, with the new weekly)."""
     out = set()
+    lag = int(cal.get("listing_lag_days", 0))
+
+    def limit(count: int, quarters: bool) -> int:
+        if count < 2 or not lag:
+            return count
+        y, m = day.year, day.month                  # most recent month-/quarter-end strictly before `day`
+        while True:
+            lf = _last_friday(y, m)
+            if lf < day and (not quarters or m in (3, 6, 9, 12)):
+                break
+            y, m = (y - 1, 12) if m == 1 else (y, m - 1)
+        return count if (day - lf).days >= lag else count - 1
+
     d = day
     for _ in range(int(cal["weekly_ahead_days"])):
         d += timedelta(days=1)
         if d.weekday() == 4:
             out.add(d)
     y, m, n = day.year, day.month, 0
-    while n < int(cal["month_ends_ahead"]):
+    while n < limit(int(cal["month_ends_ahead"]), False):
         lf = _last_friday(y, m)
         if lf >= day:
             if lf > day:
@@ -174,7 +189,7 @@ def listed_expiries(day: date, cal: dict) -> list[date]:
             n += 1
         y, m = (y + 1, 1) if m == 12 else (y, m + 1)
     y, m, n = day.year, day.month, 0
-    while n < int(cal["quarter_ends_ahead"]):
+    while n < limit(int(cal["quarter_ends_ahead"]), True):
         if m in (3, 6, 9, 12):
             lf = _last_friday(y, m)
             if lf >= day:
