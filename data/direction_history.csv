@@ -15,3 +15,4 @@ date,rules_version,rules_fingerprint,trend,momentum,drawdown,crash_fear,skew,ske
 2026-12-03,1,b52f64e51948,bearish,bearish,bullish,neutral,neutral,0.97,neutral,-1.93,,0.0,neutral,1,true,0.0,neutral
 2026-12-04,1,b52f64e51948,bearish,bearish,bullish,neutral,neutral,2.82,bearish,15.86,,0.0,neutral,1,true,0.0,neutral
 2026-12-05,1,b52f64e51948,bearish,bearish,bullish,neutral,bearish,14.04,bearish,120.0,,0.0,neutral,1,true,0.0,neutral
+2026-12-06,1,b52f64e51948,bearish,bearish,bullish,bullish,bullish,-10.85,neutral,-2.17,,0.0,neutral,1,true,0.0,neutral
