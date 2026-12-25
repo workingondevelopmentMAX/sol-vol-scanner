@@ -13,7 +13,7 @@
   ],
   "held_back": [
    "2025-07-01",
-   "2026-12-24"
+   "2026-12-25"
   ]
  },
  "horizon_days": 30,
@@ -29,9 +29,9 @@
    "periods": 13
   },
   "held_back": {
-   "days": 512,
-   "avg_move_pct": -3.74,
-   "pct_up": 43.6,
+   "days": 513,
+   "avg_move_pct": -3.76,
+   "pct_up": 43.5,
    "periods": 18
   }
  },
@@ -54,7 +54,7 @@
       ]
      },
      "held_back": {
-      "spread_points": 2.29,
+      "spread_points": 2.33,
       "enough_periods": true,
       "pass": false,
       "compared": [
@@ -100,9 +100,9 @@
       "periods": 10
      },
      "bearish": {
-      "days": 237,
-      "avg_move_pct": -0.4,
-      "pct_up": 50.2,
+      "days": 238,
+      "avg_move_pct": -0.44,
+      "pct_up": 50.0,
       "periods": 13
      },
      "unknown_days": 0
@@ -127,7 +127,7 @@
       ]
      },
      "held_back": {
-      "spread_points": 4.6,
+      "spread_points": 4.61,
       "enough_periods": true,
       "pass": false,
       "compared": [
@@ -173,9 +173,9 @@
       "periods": 12
      },
      "bearish": {
-      "days": 163,
-      "avg_move_pct": -7.05,
-      "pct_up": 39.3,
+      "days": 164,
+      "avg_move_pct": -7.06,
+      "pct_up": 39.0,
       "periods": 10
      },
      "unknown_days": 0
@@ -200,7 +200,7 @@
       ]
      },
      "held_back": {
-      "spread_points": -3.49,
+      "spread_points": -3.51,
       "enough_periods": true,
       "pass": false,
       "compared": [
@@ -234,9 +234,9 @@
     },
     "held_back": {
      "bullish": {
-      "days": 196,
-      "avg_move_pct": -6.15,
-      "pct_up": 38.3,
+      "days": 197,
+      "avg_move_pct": -6.17,
+      "pct_up": 38.1,
       "periods": 8
      },
      "neutral": {
@@ -273,7 +273,7 @@
       ]
      },
      "held_back": {
-      "spread_points": 20.32,
+      "spread_points": 20.33,
       "enough_periods": false,
       "pass": false,
       "compared": [
@@ -307,9 +307,9 @@
       "periods": 2
      },
      "other": {
-      "days": 506,
-      "avg_move_pct": -3.98,
-      "pct_up": 43.1,
+      "days": 507,
+      "avg_move_pct": -3.99,
+      "pct_up": 43.0,
       "periods": 18
      },
      "unknown_days": 0
