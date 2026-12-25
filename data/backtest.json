@@ -8,7 +8,7 @@
  },
  "period": [
   "2024-04-21",
-  "2026-12-24"
+  "2026-12-25"
  ],
  "inputs": {
   "config.toml": "b350b2301ec0ed16f200b4bf664ca4ed4b7e19816cc704771446c5fc8b2bbab2",
@@ -48,11 +48,12 @@
   "data/chains/2026-12-22.json.gz": "5028dcfb012f2ed95601336514103a16efe45c36a9aa8d6ac8e68c46416d1ec7",
   "data/chains/2026-12-23.json.gz": "933bc695fb8f5e023f47dc9eb8259f6063c25e8954ae68ca70fbbb99f2264dd9",
   "data/chains/2026-12-24.json.gz": "58f3d9c834335f7f34b064b283dddbb1e1eba6f0b485a39bb348b1494af0a991",
-  "data/iv_history.csv": "fe350683cd2bc1df3160d5a44aa22218e9549d46ce5e0c3580dc1571a9125b24",
+  "data/chains/2026-12-25.json.gz": "a66939d0ab9adb80b4a51a280905cc2ec6bf8884eee4c9ec104b111dad702284",
+  "data/iv_history.csv": "f3e7930466e5628707c72c3951f9c3e851b9f7c0456b5516979cd4e6debf0d78",
   "strategies/bull_put_spread.toml": "233c7ae8c899b58da7fe480a4fff4e580ed5f3fcc2b00fa709fadae02eb26c5c"
  },
- "data_fingerprint": "30a4e4d15ae3",
- "stored_chain_days": 36,
+ "data_fingerprint": "7b5027fc64f3",
+ "stored_chain_days": 37,
  "windows": {
   "in_sample": [
    "2024-06-01",
@@ -60,7 +61,7 @@
   ],
   "held_back": [
    "2025-07-01",
-   "2026-12-24"
+   "2026-12-25"
   ]
  },
  "window_labels": {
@@ -150,15 +151,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -832,15 +833,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -1754,15 +1755,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -2508,15 +2509,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -3141,15 +3142,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -3799,15 +3800,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -4408,15 +4409,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -4927,15 +4928,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
@@ -6304,15 +6305,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "sol_from": 149.13,
-      "sol_to": 59.7733,
-      "per_1000": -599.2
+      "sol_to": 61.5596,
+      "per_1000": -587.2
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -419.1
+      "per_1000": -401.8
      }
     }
    },
