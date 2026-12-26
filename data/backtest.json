@@ -8,7 +8,7 @@
  },
  "period": [
   "2024-04-21",
-  "2026-12-25"
+  "2026-12-26"
  ],
  "inputs": {
   "config.toml": "4852aefc39cd428044bfcb0e6914fe1ac13bb4304ce4722b9a48a94a56c52154",
@@ -49,11 +49,12 @@
   "data/chains/2026-12-23.json.gz": "933bc695fb8f5e023f47dc9eb8259f6063c25e8954ae68ca70fbbb99f2264dd9",
   "data/chains/2026-12-24.json.gz": "58f3d9c834335f7f34b064b283dddbb1e1eba6f0b485a39bb348b1494af0a991",
   "data/chains/2026-12-25.json.gz": "a66939d0ab9adb80b4a51a280905cc2ec6bf8884eee4c9ec104b111dad702284",
-  "data/iv_history.csv": "f3e7930466e5628707c72c3951f9c3e851b9f7c0456b5516979cd4e6debf0d78",
+  "data/chains/2026-12-26.json.gz": "bcb9a263199981690a8a49c03dcb4980f51e8c713e795b65a6f99960b182be23",
+  "data/iv_history.csv": "87fc8afb381a2b83d9b1c0a83667f117abea2175df8d146d7fa5691cee79a394",
   "strategies/bull_put_spread.toml": "56febf4a1a578f1032ea6bace384f7708c3ea725f40567680e81ae952ab1cb05"
  },
- "data_fingerprint": "7b5027fc64f3",
- "stored_chain_days": 37,
+ "data_fingerprint": "682601476a06",
+ "stored_chain_days": 38,
  "windows": {
   "in_sample": [
    "2024-06-01",
@@ -61,7 +62,7 @@
   ],
   "held_back": [
    "2025-07-01",
-   "2026-12-25"
+   "2026-12-26"
   ]
  },
  "window_labels": {
@@ -77,12 +78,12 @@
     "in_sample": {
      "trades": 11,
      "win_rate": 0.9091,
-     "avg_per_1000": 29.9,
+     "avg_per_1000": 30.2,
      "worst_per_1000": -885.1,
      "best_per_1000": 137.5,
-     "total_per_1000": 328.5,
+     "total_per_1000": 332.4,
      "max_drawdown_per_1000": -885.1,
-     "avg_days": 21.6,
+     "avg_days": 21.5,
      "exits": {
       "take profit": 9,
       "time exit": 1,
@@ -100,8 +101,8 @@
       "RICH, SOL up": {
        "trades": 9,
        "wins": 9,
-       "total_per_1000": 1207.6,
-       "avg_per_1000": 134.2
+       "total_per_1000": 1211.5,
+       "avg_per_1000": 134.6
       }
      },
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -151,15 +152,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -172,25 +173,25 @@
    },
    "trades": [
     {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
+     "date": "2024-06-29",
+     "S": 140.74,
+     "expiry": "2024-08-09",
+     "Ks": 121.0,
+     "Kl": 109.0,
      "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": 1.3452,
-     "pnl_per_1000": 130.5,
+     "credit": 2.5425,
+     "max_loss": 9.4575,
+     "pnl": 1.2712,
+     "pnl_per_1000": 134.4,
      "exit": "take profit",
-     "exit_date": "2024-07-16",
-     "days": 19,
+     "exit_date": "2024-07-17",
+     "days": 18,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 161.05,
+     "S_exit": 158.74,
      "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
+      "sol_30d_change_pct": -15.5,
+      "below_30d_high_pct": 19.0,
       "iv_percentile": null,
       "verdict": "RICH"
      }
@@ -759,30 +760,30 @@
    "scorecard": {
     "in_sample": {
      "trades": 16,
-     "win_rate": 0.5625,
-     "avg_per_1000": -102.3,
+     "win_rate": 0.625,
+     "avg_per_1000": -74.3,
      "worst_per_1000": -553.6,
      "best_per_1000": 141.0,
-     "total_per_1000": -1637.3,
+     "total_per_1000": -1189.1,
      "max_drawdown_per_1000": -2139.9,
-     "avg_days": 13.2,
+     "avg_days": 13.9,
      "exits": {
-      "stop": 7,
-      "take profit": 9
+      "take profit": 10,
+      "stop": 6
      },
      "stored_chain_entries": 0,
      "max_losing_streak": 3,
      "by_condition": {
       "RICH, SOL down": {
-       "trades": 7,
+       "trades": 6,
        "wins": 0,
-       "total_per_1000": -2846.8,
-       "avg_per_1000": -406.7
+       "total_per_1000": -2533.0,
+       "avg_per_1000": -422.2
       },
       "RICH, SOL up": {
-       "trades": 9,
-       "wins": 9,
-       "total_per_1000": 1209.5,
+       "trades": 10,
+       "wins": 10,
+       "total_per_1000": 1343.9,
        "avg_per_1000": 134.4
       }
      },
@@ -833,15 +834,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -854,25 +855,25 @@
    },
    "trades": [
     {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
+     "date": "2024-06-29",
+     "S": 140.74,
+     "expiry": "2024-08-09",
+     "Ks": 121.0,
+     "Kl": 109.0,
      "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": -3.2351,
-     "pnl_per_1000": -313.8,
-     "exit": "stop",
-     "exit_date": "2024-07-04",
-     "days": 7,
+     "credit": 2.5425,
+     "max_loss": 9.4575,
+     "pnl": 1.2712,
+     "pnl_per_1000": 134.4,
+     "exit": "take profit",
+     "exit_date": "2024-07-17",
+     "days": 18,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 126.72,
+     "S_exit": 158.74,
      "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
+      "sol_30d_change_pct": -15.5,
+      "below_30d_high_pct": 19.0,
       "iv_percentile": null,
       "verdict": "RICH"
      }
@@ -1682,10 +1683,10 @@
     "in_sample": {
      "trades": 14,
      "win_rate": 0.7143,
-     "avg_per_1000": -89.6,
+     "avg_per_1000": -89.4,
      "worst_per_1000": -805.0,
      "best_per_1000": 141.0,
-     "total_per_1000": -1254.9,
+     "total_per_1000": -1251.0,
      "max_drawdown_per_1000": -2201.8,
      "avg_days": 16.1,
      "exits": {
@@ -1704,8 +1705,8 @@
       "RICH, SOL up": {
        "trades": 10,
        "wins": 10,
-       "total_per_1000": 1350.7,
-       "avg_per_1000": 135.1
+       "total_per_1000": 1354.6,
+       "avg_per_1000": 135.5
       }
      },
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -1755,15 +1756,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -1776,25 +1777,25 @@
    },
    "trades": [
     {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
+     "date": "2024-06-29",
+     "S": 140.74,
+     "expiry": "2024-08-09",
+     "Ks": 121.0,
+     "Kl": 109.0,
      "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": 1.3452,
-     "pnl_per_1000": 130.5,
+     "credit": 2.5425,
+     "max_loss": 9.4575,
+     "pnl": 1.2712,
+     "pnl_per_1000": 134.4,
      "exit": "take profit",
-     "exit_date": "2024-07-16",
-     "days": 19,
+     "exit_date": "2024-07-17",
+     "days": 18,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 161.05,
+     "S_exit": 158.74,
      "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
+      "sol_30d_change_pct": -15.5,
+      "below_30d_high_pct": 19.0,
       "iv_percentile": null,
       "verdict": "RICH"
      }
@@ -2437,12 +2438,12 @@
     "in_sample": {
      "trades": 10,
      "win_rate": 0.8,
-     "avg_per_1000": -66.2,
+     "avg_per_1000": -65.8,
      "worst_per_1000": -1000.0,
      "best_per_1000": 141.7,
-     "total_per_1000": -661.8,
+     "total_per_1000": -657.9,
      "max_drawdown_per_1000": -1609.8,
-     "avg_days": 23.3,
+     "avg_days": 23.2,
      "exits": {
       "take profit": 8,
       "expiry": 2
@@ -2459,8 +2460,8 @@
       "RICH, SOL up": {
        "trades": 7,
        "wins": 7,
-       "total_per_1000": 946.6,
-       "avg_per_1000": 135.2
+       "total_per_1000": 950.5,
+       "avg_per_1000": 135.8
       }
      },
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -2509,15 +2510,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -2530,25 +2531,25 @@
    },
    "trades": [
     {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
+     "date": "2024-06-29",
+     "S": 140.74,
+     "expiry": "2024-08-09",
+     "Ks": 121.0,
+     "Kl": 109.0,
      "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": 1.3452,
-     "pnl_per_1000": 130.5,
+     "credit": 2.5425,
+     "max_loss": 9.4575,
+     "pnl": 1.2712,
+     "pnl_per_1000": 134.4,
      "exit": "take profit",
-     "exit_date": "2024-07-16",
-     "days": 19,
+     "exit_date": "2024-07-17",
+     "days": 18,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 161.05,
+     "S_exit": 158.74,
      "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
+      "sol_30d_change_pct": -15.5,
+      "below_30d_high_pct": 19.0,
       "iv_percentile": null,
       "verdict": "RICH"
      }
@@ -3070,12 +3071,12 @@
     "in_sample": {
      "trades": 11,
      "win_rate": 0.8182,
-     "avg_per_1000": -17.0,
+     "avg_per_1000": -16.7,
      "worst_per_1000": -1041.4,
      "best_per_1000": 138.0,
-     "total_per_1000": -187.1,
+     "total_per_1000": -183.2,
      "max_drawdown_per_1000": -1269.2,
-     "avg_days": 22.4,
+     "avg_days": 22.3,
      "exits": {
       "take profit": 8,
       "time exit": 3
@@ -3092,8 +3093,8 @@
       "RICH, SOL up": {
        "trades": 8,
        "wins": 8,
-       "total_per_1000": 1076.1,
-       "avg_per_1000": 134.5
+       "total_per_1000": 1080.0,
+       "avg_per_1000": 135.0
       }
      },
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -3142,15 +3143,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -3163,25 +3164,25 @@
    },
    "trades": [
     {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
+     "date": "2024-06-29",
+     "S": 140.74,
+     "expiry": "2024-08-09",
+     "Ks": 121.0,
+     "Kl": 109.0,
      "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": 1.3452,
-     "pnl_per_1000": 130.5,
+     "credit": 2.5425,
+     "max_loss": 9.4575,
+     "pnl": 1.2712,
+     "pnl_per_1000": 134.4,
      "exit": "take profit",
-     "exit_date": "2024-07-16",
-     "days": 19,
+     "exit_date": "2024-07-17",
+     "days": 18,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 161.05,
+     "S_exit": 158.74,
      "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
+      "sol_30d_change_pct": -15.5,
+      "below_30d_high_pct": 19.0,
       "iv_percentile": null,
       "verdict": "RICH"
      }
@@ -3728,12 +3729,12 @@
     "in_sample": {
      "trades": 10,
      "win_rate": 0.8,
-     "avg_per_1000": -66.2,
+     "avg_per_1000": -65.8,
      "worst_per_1000": -1000.0,
      "best_per_1000": 141.7,
-     "total_per_1000": -661.8,
+     "total_per_1000": -657.9,
      "max_drawdown_per_1000": -1609.8,
-     "avg_days": 23.3,
+     "avg_days": 23.2,
      "exits": {
       "take profit": 8,
       "expiry": 2
@@ -3750,8 +3751,8 @@
       "RICH, SOL up": {
        "trades": 7,
        "wins": 7,
-       "total_per_1000": 946.6,
-       "avg_per_1000": 135.2
+       "total_per_1000": 950.5,
+       "avg_per_1000": 135.8
       }
      },
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -3800,15 +3801,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -3821,25 +3822,25 @@
    },
    "trades": [
     {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
+     "date": "2024-06-29",
+     "S": 140.74,
+     "expiry": "2024-08-09",
+     "Ks": 121.0,
+     "Kl": 109.0,
      "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": 1.3452,
-     "pnl_per_1000": 130.5,
+     "credit": 2.5425,
+     "max_loss": 9.4575,
+     "pnl": 1.2712,
+     "pnl_per_1000": 134.4,
      "exit": "take profit",
-     "exit_date": "2024-07-16",
-     "days": 19,
+     "exit_date": "2024-07-17",
+     "days": 18,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 161.05,
+     "S_exit": 158.74,
      "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
+      "sol_30d_change_pct": -15.5,
+      "below_30d_high_pct": 19.0,
       "iv_percentile": null,
       "verdict": "RICH"
      }
@@ -4339,12 +4340,12 @@
     "in_sample": {
      "trades": 7,
      "win_rate": 0.7143,
-     "avg_per_1000": -94.4,
+     "avg_per_1000": -92.1,
      "worst_per_1000": -1000.0,
      "best_per_1000": 277.9,
-     "total_per_1000": -660.8,
+     "total_per_1000": -644.5,
      "max_drawdown_per_1000": -2000.0,
-     "avg_days": 38.3,
+     "avg_days": 39,
      "exits": {
       "expiry": 7
      },
@@ -4352,16 +4353,16 @@
      "max_losing_streak": 2,
      "by_condition": {
       "RICH, SOL down": {
-       "trades": 4,
-       "wins": 2,
-       "total_per_1000": -1470.1,
-       "avg_per_1000": -367.5
+       "trades": 3,
+       "wins": 1,
+       "total_per_1000": -1722.6,
+       "avg_per_1000": -574.2
       },
       "RICH, SOL up": {
-       "trades": 3,
-       "wins": 3,
-       "total_per_1000": 809.3,
-       "avg_per_1000": 269.8
+       "trades": 4,
+       "wins": 4,
+       "total_per_1000": 1078.1,
+       "avg_per_1000": 269.5
       }
      },
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
@@ -4409,15 +4410,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -4430,50 +4431,50 @@
    },
    "trades": [
     {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
+     "date": "2024-06-29",
+     "S": 140.74,
+     "expiry": "2024-08-09",
+     "Ks": 121.0,
+     "Kl": 109.0,
      "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": 2.6903,
-     "pnl_per_1000": 261.0,
+     "credit": 2.5425,
+     "max_loss": 9.4575,
+     "pnl": 2.5425,
+     "pnl_per_1000": 268.8,
      "exit": "expiry",
-     "exit_date": "2024-08-03",
-     "days": 37,
+     "exit_date": "2024-08-10",
+     "days": 42,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 140.88,
+     "S_exit": 156.77,
      "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
+      "sol_30d_change_pct": -15.5,
+      "below_30d_high_pct": 19.0,
       "iv_percentile": null,
       "verdict": "RICH"
      }
     },
     {
-     "date": "2024-08-03",
-     "S": 140.88,
-     "expiry": "2024-09-13",
-     "Ks": 121.0,
-     "Kl": 109.0,
-     "delta": -0.247,
-     "credit": 2.5428,
-     "max_loss": 9.4572,
-     "pnl": 2.5428,
-     "pnl_per_1000": 268.9,
+     "date": "2024-08-10",
+     "S": 156.77,
+     "expiry": "2024-09-20",
+     "Ks": 130.0,
+     "Kl": 117.5,
+     "delta": -0.244,
+     "credit": 2.7144,
+     "max_loss": 9.7856,
+     "pnl": 2.7144,
+     "pnl_per_1000": 277.4,
      "exit": "expiry",
-     "exit_date": "2024-09-14",
+     "exit_date": "2024-09-21",
      "days": 42,
      "chain": "model",
      "verdict": "RICH",
-     "S_exit": 137.17,
+     "S_exit": 147.25,
      "entry_conditions": {
-      "sol_30d_change_pct": 11.2,
-      "below_30d_high_pct": 26.8,
-      "iv_percentile": 56.9,
+      "sol_30d_change_pct": 15.6,
+      "below_30d_high_pct": 18.6,
+      "iv_percentile": 95.8,
       "verdict": "RICH"
      }
     },
@@ -4928,15 +4929,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -6229,16 +6230,16 @@
    },
    "scorecard": {
     "in_sample": {
-     "trades": 184,
-     "win_rate": 0.7065,
-     "avg_per_1000": -94.5,
+     "trades": 183,
+     "win_rate": 0.7049,
+     "avg_per_1000": -95.7,
      "worst_per_1000": -1059.1,
      "best_per_1000": 145.8,
-     "total_per_1000": -17381.2,
+     "total_per_1000": -17511.7,
      "max_drawdown_per_1000": -28680.0,
      "avg_days": 20.4,
      "exits": {
-      "take profit": 121,
+      "take profit": 120,
       "time exit": 40,
       "stop": 23
      },
@@ -6252,9 +6253,9 @@
        "avg_per_1000": -387.0
       },
       "RICH, SOL up": {
-       "trades": 103,
-       "wins": 103,
-       "total_per_1000": 13965.0,
+       "trades": 102,
+       "wins": 102,
+       "total_per_1000": 13834.5,
        "avg_per_1000": 135.6
       }
      },
@@ -6305,15 +6306,15 @@
      "by_condition_label": "What SOL did during the trade: the vol verdict on entry day and whether SOL ended the trade higher or lower. Known only afterwards, so never 'past days like today'.",
      "hold_sol": {
       "from": "2025-07-01",
-      "to": "2026-12-25",
+      "to": "2026-12-26",
       "sol_from": 149.13,
-      "sol_to": 61.5596,
-      "per_1000": -587.2
+      "sol_to": 59.8243,
+      "per_1000": -598.8
      },
      "dca_sol": {
       "buys": 78,
       "every_days": 7,
-      "per_1000": -401.8
+      "per_1000": -418.7
      }
     }
    },
@@ -6325,30 +6326,6 @@
     "text": "Losing: lost money (or made none) in both periods."
    },
    "trades": [
-    {
-     "date": "2024-06-27",
-     "S": 145.31,
-     "expiry": "2024-08-02",
-     "Ks": 126.0,
-     "Kl": 113.0,
-     "delta": -0.247,
-     "credit": 2.6903,
-     "max_loss": 10.3097,
-     "pnl": 1.3452,
-     "pnl_per_1000": 130.5,
-     "exit": "take profit",
-     "exit_date": "2024-07-16",
-     "days": 19,
-     "chain": "model",
-     "verdict": "RICH",
-     "S_exit": 161.05,
-     "entry_conditions": {
-      "sol_30d_change_pct": -14.9,
-      "below_30d_high_pct": 16.4,
-      "iv_percentile": null,
-      "verdict": "RICH"
-     }
-    },
     {
      "date": "2024-06-29",
      "S": 140.74,
